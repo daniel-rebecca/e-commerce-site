@@ -1,0 +1,218 @@
+@media (max-width: 768px) {
+    .navbar{
+        padding: 16px 5% ;
+    }
+    .logo{
+        font-size: 23 px;
+    }
+    .nav-links {
+        position: fixed;
+        top: 0;
+        z-index: 1001;
+        right: 0;
+        width: 70%;
+        height: 100vh;
+        left: 70%;
+        background: #f8f5ed ;
+        flex-direction: column;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 40px;
+        gap: 30px;
+        list-style: none;
+        transition: transform 0.4s ease;
+        transform: translateX(100%);
+        box-shadow: -5px 0 20px rgba(0,0,0,0.08);
+    }
+    .nav-links.active{
+        right: 0;
+        transform: translateX(0);
+    }
+    .nav-icons{
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .nav-links ul{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-links ul li{
+        display: block;
+        width: 100%;
+    }
+    .menu-toggle{
+        display: block;
+        position: relative;
+        z-index: 1002;
+    }
+    .nav-actions{
+        gap: 14px;
+    }
+    .checkout-link{
+        padding: 9px 12px;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+    /* .close-menu{
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 25px;
+    } */
+    /* .hero{
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+    } */
+    .hero-content p{
+        font-size: 14px;
+    }
+    .hero-content h1{
+        font-size: 34px;
+    }
+    .categories{
+        padding: 60px 5%;
+    }
+    .category-container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    .category-card{
+        height: 300px;
+    }
+    .section-heading h2{
+        font-size: 32px;
+    }
+    .featured-products{
+        padding: 65px 5%;
+    }
+    .product-container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .featured-products .section-heading h2{
+        font-size: 30px;
+    }
+}
+
+
+
+
+
+@media (max-width: 500px) {
+    .navbar{
+        padding: 14px 4%;
+    }
+    .logo{
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+    .nav-icons{
+        gap: 10px;
+    }
+    .cart-link{
+        font-size: 12px;
+    }
+    .checkout-link{
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+    .menu-toggle{
+        font-size: 21px;
+    }
+    .nav-links{
+        width: 85%;
+        padding: 30px;
+        gap: 25px;
+    }
+    .nav-links li a{
+        font-size: 15px;
+    }
+    .hero{
+        padding: 30px 4%;
+        height: 60%;
+        display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 100px;
+    overflow: hidden;
+    position: relative;
+    /* justify-content: space-between; */
+    /* padding: 60px 6%; */
+    /* padding-right: 6%; */
+    /* background: #f8f5ed; */
+        
+    }
+    .hero-content h1{
+        font-size: 18px;
+        height: 60%;
+    }
+    .hero-subtitle{
+        font-size: 8px;
+    }
+    .hero-content p{
+        font-size: 10px;
+    }
+    .hero-btn{
+        padding: 10px 14px;
+        font-size: 10px;
+    }
+    .hero-image{
+        width: 280px;
+        height: 100%;
+    }
+    .hero-image img{
+        object-position: center;
+    }
+    .categories{
+        padding: 45px 4%;
+    }
+    .category-container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    .category-card{
+        height: 220px;
+    }
+    .category-info{
+        padding: 15px 12px;
+    }
+    .category-info span{
+        font-size: 10px;
+    }
+    .category-info h2{
+        font-size: 28px;
+    }
+    .category-info p{
+        font-size: 12px;
+    }
+    .featured-products{
+        padding: 50px 4%;
+    }
+    .product-container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    .featured-products .section-heading{
+        margin-bottom: 28px;
+    }
+    .featured-products .section-heading h2{
+        font-size: 25px;
+    }
+    .featured-products .section-heading p{
+        font-size: 12px;
+    }
+    .view-all{
+        margin-top: 30px;
+    }
+    .view-all a{
+        padding: 12px 23px;
+        font-size: 12px;
+    }
+
+}
