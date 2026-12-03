@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/mobile.css">
+    <link rel="stylesheet" href="./fontawesome5/fontawesome-free-5.15.3-web/css/all.min.css">
+    <!-- #053229, #355e58, #ffedd1, #bcdddc, #ffffff, #b89d47, -->
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="navbar">
+            <!-- <div class="nav -logo"> -->
+               <a href="index.html" class="logo">
+                <img src="./asset/logo.png" alt="" class="logo">
+                   <!-- <img src="./asset/60a34754b9c27a46d2e498da_aven-color.png" alt="" class="logo"> -->
+                    <!-- ELVARE -->
+                </a> 
+            <!-- </div> -->
+            <div class="nav-links" id="navLinks">
+                <ul>
+                    <!-- <button type="button" class="close-menu" id="closeMenu">
+                        &times;
+                    </button> -->
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="product.html" class="active">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Cart</span>
+                </a>
+                <a href="checkout.html" class="checkout-link">
+                    <i class="fas fa"></i>
+                    Checkout</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle-menu">
+                <i class="fas fa-bars"></i></button>
+           
+        </div>
+    </header>
+    <main>
+  <section class="product-details" id="productDetails">
+    <div class="product-image">
+        <img src="" alt="" id="productImage">
+    </div>
+    <div class="product-info">
+        <p id="productCategory"></p>
+        <h1 id="productName"></h1>
+        <div class="product-price">
+            <span id="productPrice"></span>
+            <del id="oldPrice"></del>
+        </div>
+        <p id="productDescription"></p>
+        <div class="product-option">
+            <label for="">Select Size</label>
+            <select name="" id="productSize"><option value="">Choose Size</option></select>
+        </div>
+        <div class="product-option">
+            <label for="">Select Color</label>
+            <select name="" id="productColor">Choose Color</select>
+        </div>
+        <div class="product-option">
+            <label for="">Quantity</label>
+            <input type="number" name="" id="productQuantity" value="1" min="1">
+        </div>
+        <p id="productStock"></p>
+        <button id="addToCart" class="add-to-cart">
+            <i class="fas fa-shopping-bag"></i>
+            Add to Cart
+        </button>
+    </div>
+  </section>
+    </main>
+   
+    <script src="js/products.js"></script>
+    <script src="js/product.js"></script>
+    <!-- <script src="./js/app.js" ></script> -->
+</body>
+</html>

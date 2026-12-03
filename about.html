@@ -1,52 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>E-Commerce</title>
-    <link rel="stylesheet" href="./css/styles.css">
-    <link rel="stylesheet" href="./css/mobile.css">
-    <link rel="stylesheet" href="./fontawesome5/fontawesome-free-5.15.3-web/css/all.min.css">
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/mobile.css" />
+    <link
+      rel="stylesheet"
+      href="./fontawesome5/fontawesome-free-5.15.3-web/css/all.min.css"
+    />
     <!-- #053229, #355e58, #ffedd1, #bcdddc, #ffffff, #b89d47, -->
-</head>
-<body>
+  </head>
+
+  <body>
     <!-- NAVBAR -->
     <header class="header">
-        <div class="navbar">
-            <!-- <div class="nav -logo"> -->
-               <a href="index.html" class="logo">
-                   <!-- <img src="./asset/60a34754b9c27a46d2e498da_aven-color.png" alt="" class="logo"> -->
-                    ELVARE
-                </a> 
-            <!-- </div> -->
-            <div class="nav-links" id="navLinks">
-                <ul>
-                    <!-- <button type="button" class="close-menu" id="closeMenu">
+      <div class="navbar">
+        <!-- <div class="nav -logo"> -->
+        <a href="index.html" class="logo">
+          <img src="./asset/logo.png" alt="" class="logo" />
+          <!-- <img src="./asset/60a34754b9c27a46d2e498da_aven-color.png" alt="" class="logo"> -->
+          <!-- ELVARE -->
+        </a>
+        <!-- </div> -->
+        <div class="nav-links" id="navLinks">
+          <ul>
+            <!-- <button type="button" class="close-menu" id="closeMenu">
                         &times;
                     </button> -->
-                    <li><a href="index.html" >Home</a></li>
-                    <li><a href="product.html">Shop</a></li>
-                    <li><a href="about.html" class="active">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-            <div class="nav-icons">
-                <a href="cart.html" class="cart-link">
-                    <i class="fas fa-shopping-bag"></i>
-                    <span>Cart</span>
-                </a>
-                <a href="checkout.html" class="checkout-link">
-                    <i class="fas fa"></i>
-                    Checkout</a>
-            </div>
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle-menu">
-                <i class="fas fa-bars"></i></button>
-           
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Shop</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </div>
+        <div class="nav-icons">
+          <a href="cart.html" class="cart-link">
+            <i class="fas fa-shopping-bag"></i>
+            <span>Cart</span>
+          </a>
+          <a href="checkout.html" class="checkout-link">
+            <i class="fas fa"></i>
+            Checkout</a
+          >
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle-menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
     </header>
-    
+    <main>
+      <section class="about-hero">
+        <div class="about-hero-content">
+          <span>OUR STORY</span>
+          <h1>Elegance in Every Details</h1>
+          <p>
+            A thoughtful approach to fashion and everyday living. Discover a
+            collection inspired by timeless style, quality and the beauty of
+            simplicity
+          </p>
+        </div>
+        <div class="about-hero-image">
+          <img src="./asset/download.avif" alt="ELVARE fashion collection" />
+        </div>
+      </section>
+      <section class="brand-story">
+        <div class="story-image">
+          <img src="./asset/img" alt="Minimalist fashion lifestyle" />
+        </div>
+        <div class="story-content">
+          <span>THE ELVARE PHILOSOPHY</span>
+          <h2>Style That Feels Like You.</h2>
+          <p>
+            ELVARE was created with a simple idea; style should feel effortless,
+            personal and lasting
+          </p>
+          <p>
+            We believe that the right pieces do more than complete an oufit.
+            They express confidence, individuality and a quiet sense of
+            elegance.
+          </p>
+          <p>
+            From carefully selected fashion pieces to everyday lifestyle
+            essentials, our collection is designed to bring beauty and intention
+            into the little moments of life
+          </p>
+        </div>
+      </section>
+      <section class="brand-values">
+        <div class="section-heading">
+            <span>WHAT WE BELIEVE</span>
+            <h2>The ELVARE Standard</h2>
+        </div>
+        <div class="values-container">
+            <div class="value-card">
+                <i class="fas fa-gem"></i>
+                <h3>Timeless Style</h3>
+                <p>Pieces chosen to remain beautiful beyond passing trends.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-heart"></i>
+                <h3>Thoughtful Selection</h3>
+                <p>Every collection is selected with care, purpose and attention to detail.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-star"></i>
+                <h3>Everyday Elegance</h3>
+                <p>Making refined style part of your everyday lifestyle.</p>
+            </div>
 
-    <script src="./js/app.js" ></script>
-</body>
+        </div>
+      </section>
+      <section class="about-cta">
+        <span>DISCOVER YOUR STYLE</span>
+        <h2>Find Pieces That Speak To You.</h2>
+        <p>Explore the ELVARE collection and discover your next favourite piece.</p>
+        <a href="products.html" class="about-btn">Explore Collection</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo"
+            ><img src="./asset/logo.png" alt="" class="logo-1"
+          /></a>
+          <p>
+            Timeless fashion. Effortless elegance. Discover thoughtfully
+            selected fashion and lifestyle essentials.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h3>Customer Service</h3>
+          <a href="cart.html"> My Cart</a>
+          <a href="checkout.html">Checkout</a>
+          <a href="product.html">Products</a>
+        </div>
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <i class="fab fa-facebook"></i>
+            </a>
+            <a href="#" aria-label="x">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy;2026. ELVARE. All right reserved.</p>
+      </div>
+    </footer>
+    <script src="./js/app.js"></script>
+  </body>
 </html>

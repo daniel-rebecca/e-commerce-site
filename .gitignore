@@ -1,0 +1,6 @@
+# Font Awesome
+**/fontawesome/
+**/font-awesome/
+**/@fortawesome/
+# Ignore Font Awesome
+node_modules/@fortawesome/
